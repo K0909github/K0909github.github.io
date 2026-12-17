@@ -27,6 +27,13 @@ export function Timeline() {
                                         <span className="exp-period">{t(item.period)}</span>
                                     </div>
                                     <p className="mt-1 text-sm text-gray-400">{t(item.role)}</p>
+                                    {item.works && (
+                                        <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-sm text-gray-400 marker:text-violet-500">
+                                            {item.works.map(work => (
+                                                <li key={work}>{t(work)}</li>
+                                            ))}
+                                        </ul>
+                                    )}
                                 </div>
                             </motion.li>
                         ))}

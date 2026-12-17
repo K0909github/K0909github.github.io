@@ -41,6 +41,8 @@ export interface TimelineItem {
     org: MessageKey;
     period: MessageKey;
     role: MessageKey;
+    // 担当した業務。役割の下に箇条書きで補足する
+    works?: MessageKey[];
     // 現在も続いている所属は点が脈打つ
     current?: boolean;
 }
@@ -50,10 +52,10 @@ export const timelineGroups: { title: MessageKey; items: TimelineItem[] }[] = [
     {
         title: 'expGroupWork',
         items: [
-            { logo: 'unseed.png', org: 'affUnseed', period: 'periodUnseed', role: 'roleUnseed', current: true },
-            { logo: 'epicai.png', org: 'affEpicAi', period: 'periodEpicAi', role: 'roleEpicAi', current: true },
-            { logo: 'rakuten-mobile.png', org: 'affRakutenMobile', period: 'periodRakuten', role: 'roleRakutenIntern' },
-            { logo: 'fastneura.png', darkLogo: true, org: 'affFastNeura', period: 'periodFastNeura', role: 'roleFastNeura', current: true },
+            { logo: 'unseed.png', org: 'affUnseed', period: 'periodUnseed', role: 'roleUnseed', works: ['workUnseedRag', 'workUnseedTable', 'workUnseedDebug'] },
+            { logo: 'epicai.png', org: 'affEpicAi', period: 'periodEpicAi', role: 'roleEpicAi', works: ['workEpicAiAgent', 'workEpicAiJudge'], current: true },
+            { logo: 'rakuten-mobile.png', org: 'affRakutenMobile', period: 'periodRakuten', role: 'roleRakutenIntern', works: ['workRakutenVlm'] },
+            { logo: 'fastneura.png', darkLogo: true, org: 'affFastNeura', period: 'periodFastNeura', role: 'roleFastNeura', works: ['workFastNeuraRobot', 'workFastNeuraBio', 'workFastNeuraEeg', 'workFastNeuraBmi'], current: true },
         ],
     },
     {
