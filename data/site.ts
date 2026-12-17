@@ -52,8 +52,8 @@ export const timelineGroups: { title: MessageKey; items: TimelineItem[] }[] = [
     {
         title: 'expGroupWork',
         items: [
-            { logo: 'unseed.png', org: 'affUnseed', period: 'periodUnseed', role: 'roleUnseed', works: ['workUnseedRag', 'workUnseedTable', 'workUnseedDebug'] },
             { logo: 'epicai.png', org: 'affEpicAi', period: 'periodEpicAi', role: 'roleEpicAi', works: ['workEpicAiAgent', 'workEpicAiJudge'], current: true },
+            { logo: 'unseed.png', org: 'affUnseed', period: 'periodUnseed', role: 'roleUnseed', works: ['workUnseedRag', 'workUnseedTable', 'workUnseedDebug'] },
             { logo: 'rakuten-mobile.png', org: 'affRakutenMobile', period: 'periodRakuten', role: 'roleRakutenIntern', works: ['workRakutenVlm'] },
             { logo: 'fastneura.png', darkLogo: true, org: 'affFastNeura', period: 'periodFastNeura', role: 'roleFastNeura', works: ['workFastNeuraRobot', 'workFastNeuraBio', 'workFastNeuraEeg', 'workFastNeuraBmi'], current: true },
         ],
